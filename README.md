@@ -40,16 +40,6 @@ npm run dev
 
 ---
 
-## 🌐 Live Application
-The system is deployed and accessible for demonstration at:  
-**[Nyayodaya Live Dashboard](https://nyayodaya-demo-prod.up.railway.app/login)**
-
-**Demo Access Credentials:**
-*   **Email:** `test@example.com`
-*   **Password:** `Test@123` (*Note: These are demo credentials for evaluation*)
-
----
-
 ## 🏗️ System Architecture
 
 Nyayodaya utilizes a decoupled, high-performance architecture:
