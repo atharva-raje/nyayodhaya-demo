@@ -81,6 +81,17 @@ The repository includes original judgment PDFs for testing:
 *   **Human-in-the-Loop Learning**: A feedback mechanism where an officer's edits are fed back into the agent's memory.
 *   **Reasoning Adaptation**: The system learns to adopt the specific legal reasoning and preferences of the department over time.
 
+
+Copyright & Usage
+
+Copyright © 2026 Nyayodaya Contributors. All rights reserved.
+
+This repository is published for portfolio, demonstration, and professional evaluation purposes.
+
+Except as permitted by GitHub's Terms of Service or applicable law, commercial use, redistribution, modification, or incorporation of this project's original source code into other products requires prior written permission from the copyright holders.
+
+Third-party dependencies remain subject to their respective licenses.
+
 ---
 
 *Nyayodaya — Empowering the state with intelligence, ensuring justice through compliance.*
