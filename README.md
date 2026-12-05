@@ -82,7 +82,7 @@ The repository includes original judgment PDFs for testing:
 *   **Reasoning Adaptation**: The system learns to adopt the specific legal reasoning and preferences of the department over time.
 
 
-Copyright & Usage
+## Copyright & Usage
 
 Copyright © 2026 Nyayodaya Contributors. All rights reserved.
 
